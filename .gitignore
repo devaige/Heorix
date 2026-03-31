@@ -90,3 +90,4 @@ ohos/local.properties
 .DS_Store
 .history/
 Thumbs.db
+.claude
